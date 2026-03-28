@@ -1,0 +1,18 @@
+in VScode open new directery
+
+go to (top menu) View > Command Pallete
+
+In the Command Pallete, search for Python: Create Environment
+
+From the list select Venv
+
+Select the Python interpreter to be used
+
+Wait for the virtual Environment to finish creation
+
+Go to (top menu) Terminal > New Terminal
+
+Check the terminal language and change it to cmd 
+
+In the [cmd] terminal, type:
+python -m pip install flask
